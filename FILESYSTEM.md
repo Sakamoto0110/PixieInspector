@@ -13,10 +13,10 @@
 
 This map locates Inspector-owned facts. Start at the
 [documentation index](docs/README.md) for a technical question, or the
-[workspace entry](../../.governance/workplaces/void-workplace/README.md) for
+[workspace entry](../.governance/workplaces/void-workplace/README.md) for
 coordination across Engine, Editor, Inspector and Lib. The
-[shared contract](../../.governance/DOCUMENTATION.md) and
-[workspace policy](../../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
+[shared contract](../.governance/DOCUMENTATION.md) and
+[workspace policy](../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
 govern shared constraints; the [Inspector policy](docs/governance/documentation-policy.md)
 defines local specialization. A peer dependency does not become Inspector's parent.
 
@@ -38,8 +38,8 @@ defines local specialization. A peer dependency does not become Inspector's pare
 
 ## Shared coordination and project responsibility
 
-The [workspace ROADMAP](../../.governance/workplaces/void-workplace/ROADMAP.md)
-and [workspace TODO](../../.governance/workplaces/void-workplace/TODO.md) own the
+The [workspace ROADMAP](../.governance/workplaces/void-workplace/ROADMAP.md)
+and [workspace TODO](../.governance/workplaces/void-workplace/TODO.md) own the
 shared coordination parents originating as Engine 053-056, 060 and 061.
 Inspector records its contributions in its own planners and links the workspace
 parent; it does not maintain a second mutable copy of that parent's status.

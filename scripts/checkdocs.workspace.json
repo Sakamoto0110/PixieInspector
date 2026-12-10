@@ -17,7 +17,7 @@
   "scopeId": "pixieinspector",
   "scopes": [
     {
-      "path": "../../.governance",
+      "path": "../.governance",
       "optional": false,
       "id": "void-workplace"
     },
@@ -37,6 +37,6 @@
       "id": "pixielib"
     }
   ],
-  "identityManifest": "../../.governance/workplaces/void-workplace/docs/governance/registry.json",
-  "identityBaseline": "../../.governance/workplaces/void-workplace/docs/governance/registry.b0-b5.json"
+  "identityManifest": "../.governance/workplaces/void-workplace/docs/governance/registry.json",
+  "identityBaseline": "../.governance/workplaces/void-workplace/docs/governance/registry.b0-b5.json"
 }

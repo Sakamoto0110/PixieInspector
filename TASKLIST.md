@@ -52,10 +52,10 @@ These are relocated existing tasks, not new product scope. Parent status and acc
 
 ### PIXIE-TODO-060 contribution
 
-**Parent:** [PIXIE-TODO-060](../../.governance/workplaces/void-workplace/TODO.md#pixie-todo-060--separate-engine-sdk-game-runtime-and-editor-delivery).
+**Parent:** [PIXIE-TODO-060](../.governance/workplaces/void-workplace/TODO.md#pixie-todo-060--separate-engine-sdk-game-runtime-and-editor-delivery).
 
 <a id="pixie-task-249"></a>
 - `PIXIE-TASK-249` — **Status:** open — B7: qualify the D08-selected immutable local Inspector core/view package pair and extra feature baseline after whole-block assignment and exact clearance. Supply package-only G4 evidence without requiring sibling Inspector sources or remote publication. B5 owns Editor feature conditions, icons, semantic mapping and grouped-history adoption. Broader core/view behavior changes need a path or contract amendment.
 
-[Required current block constraints](../../.governance/workplaces/void-workplace/TASKLIST.md#b6b7b8--standalone-adapters-and-conditional-dependencies). If parent/block context is unavailable, this task is unresolved for execution; the pinned reference is not a substitute.
+[Required current block constraints](../.governance/workplaces/void-workplace/TASKLIST.md#b6b7b8--standalone-adapters-and-conditional-dependencies). If parent/block context is unavailable, this task is unresolved for execution; the pinned reference is not a substitute.
 <!-- END inherited-contributions -->
