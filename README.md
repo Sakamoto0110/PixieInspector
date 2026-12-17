@@ -51,8 +51,8 @@ supplies the primitives.
 - [`docs/`](docs/README.md): documentation index, the module references, the
   development guide, proposals and [recorded outcomes](docs/history/README.md).
 
-The [workspace entry](../../.governance/workplaces/void-workplace/README.md) routes
-shared coordination; its [policy](../../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
+The [workspace entry](../.governance/workplaces/void-workplace/README.md) routes
+shared coordination; its [policy](../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
 governs shared constraints. Inspector retains its core/view contracts, packages,
 evidence, [PR rules](docs/governance/documentation-policy.md#commits) and
 [release procedure](docs/development.md#packages). Peer consumption

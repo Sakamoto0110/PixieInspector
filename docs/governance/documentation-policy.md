@@ -36,8 +36,8 @@ bindings route that configuration and are not durable authority.
 
 ## Authority
 
-The [shared documentation contract](../../../../.governance/DOCUMENTATION.md)
-and [Pixie workspace policy](../../../../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
+The [shared documentation contract](../../../.governance/DOCUMENTATION.md)
+and [Pixie workspace policy](../../../.governance/workplaces/void-workplace/docs/governance/documentation-policy.md)
 are the adopted parent rules for shared constraints and coordination. Their
 precedence is limited to that scope. Inspector source, build wiring, core/view
 contracts, package responsibilities and evidence keep their owners below.
@@ -94,8 +94,8 @@ children reference their parent and do not expand its scope. Owner instructions
 can authorize work; record the accepted scope without creating another queue.
 
 Shared coordination parents live in the
-[workspace ROADMAP](../../../../.governance/workplaces/void-workplace/ROADMAP.md)
-and [workspace TODO](../../../../.governance/workplaces/void-workplace/TODO.md).
+[workspace ROADMAP](../../../.governance/workplaces/void-workplace/ROADMAP.md)
+and [workspace TODO](../../../.governance/workplaces/void-workplace/TODO.md).
 Inspector contribution entries link those parents while keeping local scope,
 dependencies and gates here. Pinned fallback excerpts in project planners are
 dated, non-authoritative context; only the workspace owner maintains current
